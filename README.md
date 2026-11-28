@@ -72,7 +72,7 @@ No flags to tune — once your keys are in `.env`, the engine runs at its full c
 
 ## About Lunon
 
-[Lunon](https://lunon.ai) is an AI-native consulting firm — commercial due diligence, market assessments, and technology assessments for private equity and global enterprises. We benchmark in the open because DRB measures, on a shared and contested task set, the same thing our clients pay for: accurate, well-sourced, deeply synthesized research. The work that moves our score is the work that improves the deliverable.
+[Lunon](https://lunon.ai) is an AI transformation company based in New York. Our engineers work inside a client's company to build custom AI agents on its data and run them inside the software it already uses. We benchmark in the open because DRB measures, on a shared and contested task set, what those systems depend on: accurate, well-sourced, deeply synthesized research. The work that moves our score is the work that improves what we ship.
 
 ## License
 
